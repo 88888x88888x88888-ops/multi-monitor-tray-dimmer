@@ -1,0 +1,10 @@
+[package]
+name = "multi-monitor-tray-dimmer"
+version = "1.2.6"
+edition = "2021"
+description = "Lightweight Windows tray utility to dim and control brightness per monitor via Frosted Translucent Glass UI, DDC/CI, and global hotkeys."
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
